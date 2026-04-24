@@ -1,0 +1,27 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+
+# Flutter specific
+*.g.dart
+*.freezed.dart
+
+# IntelliJ
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Android/Flutter
+build/
+.gradle/
+
+# Local configuration (contains API keys etc.)
+.env
+
+# Test coverage
+coverage/
